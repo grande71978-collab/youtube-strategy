@@ -1,0 +1,76 @@
+name: Weekly BGM Strategy Analysis
+
+# 毎週月曜 9:00 JST (0:00 UTC) に自動実行
+# 手動実行も可能 (Actions タブ → "Run workflow")
+on:
+  schedule:
+    - cron: "0 0 * * 1"
+  workflow_dispatch:
+    inputs:
+      skip_collect:
+        description: "データ収集をスキップ（分析+出力のみ）"
+        required: false
+        default: "false"
+        type: boolean
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # YouTube API キーは GitHub Secrets に保存
+      # Settings → Secrets and variables → Actions → New repository secret
+      # シークレット名: YOUTUBE_API_KEY
+      - name: Inject API key from secrets
+        run: |
+          python - <<'EOF'
+          import json, os
+          with open("config.json") as f:
+              cfg = json.load(f)
+          cfg["api"]["youtube_api_key"] = os.environ["YOUTUBE_API_KEY"]
+          with open("config.json", "w") as f:
+              json.dump(cfg, f, ensure_ascii=False, indent=2)
+          print("API key injected.")
+          EOF
+        env:
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+
+      - name: Run full pipeline (collect → analyze → export)
+        if: ${{ inputs.skip_collect != 'true' }}
+        run: python run_pipeline.py
+
+      - name: Run analyze + export only (skip collect)
+        if: ${{ inputs.skip_collect == 'true' }}
+        run: python run_pipeline.py --analyze
+
+      # 生成されたCSVとレポートを成果物として保存 (30日間保持)
+      - name: Upload analysis artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: analysis-${{ github.run_number }}-${{ github.run_attempt }}
+          path: |
+            sheets/*.csv
+            A_Market/*.md
+            A_Market/*.json
+            B_Competitor/competitor_summary.json
+          retention-days: 30
+
+      # 結果をリポジトリにコミット（スプレッドシートの履歴保持）
+      - name: Commit updated sheets and reports
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sheets/ A_Market/ B_Competitor/competitor_summary.json || true
+          git diff --cached --quiet || git commit -m "chore: weekly analysis update $(date -u +'%Y-%m-%d')"
+          git push origin HEAD
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
