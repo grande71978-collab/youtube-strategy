@@ -1,0 +1,76 @@
+{
+  "project": {
+    "name": "Yamato Zen Relaxing",
+    "genre": "Japanese Ambient / Zen / Meditation Music",
+    "primary_market": "North America (US-centric)",
+    "language": "English (titles/descriptions), Japanese (branding accents)",
+    "created": "2026-03-26"
+  },
+  "api": {
+    "youtube_api_key": "AIzaSyBqlHZuNWHZfQ1sQ58aBM6kJV_aMVVDxRQ",
+    "youtube_api_version": "v3",
+    "base_url": "https://www.googleapis.com/youtube/v3"
+  },
+  "channels": {
+    "own": {
+      "videos": [
+        "sQ6uuZBrK5w",
+        "9cM-0e6rR5k",
+        "oMtmgLYV6YY",
+        "SLaTX3h2nR8",
+        "VSf1Sxw5GxI"
+      ]
+    },
+    "competitors": [
+      "@ZenSamuraiMeditations",
+      "@Japan_Exotic_Echoes",
+      "@SamuraiRelax-TraditionalJapane",
+      "@禅の音-ZenSounds",
+      "@samuraimusic-r8y",
+      "@Nameless_Ronin",
+      "@Bushido_Sound",
+      "@samurai_listening_Zen_Music",
+      "@山隱塵音"
+    ],
+    "benchmarks": [
+      "@RollinSoundRelax"
+    ]
+  },
+  "instruments": {
+    "primary": ["shakuhachi", "shinobue", "koto", "harp"],
+    "secondary": ["taiko", "biwa", "shamisen", "singing_bowl"],
+    "mood_tags": ["zen", "meditation", "relaxation", "focus", "ambience", "sleep", "study"]
+  },
+  "keywords": {
+    "core_seo": [
+      "Japanese meditation music",
+      "Zen music",
+      "shakuhachi flute",
+      "koto music",
+      "Japanese ambient",
+      "samurai music",
+      "Japanese relaxing music",
+      "traditional Japanese music",
+      "shinobue flute",
+      "Japanese sleep music"
+    ],
+    "long_tail": [
+      "1 hour Japanese meditation music",
+      "Japanese zen music for studying",
+      "relaxing koto music for sleep",
+      "shakuhachi flute meditation",
+      "Japanese ambient music for focus",
+      "samurai music ambience",
+      "peaceful Japanese music"
+    ]
+  },
+  "output_dirs": {
+    "market": "A_Market",
+    "competitor": "B_Competitor",
+    "own_channel": "C_OwnChannel"
+  },
+  "collection": {
+    "max_videos_per_channel": 20,
+    "max_results_per_request": 50
+  }
+}
