@@ -1,0 +1,9 @@
+{
+  "browser": "chrome",
+  "open_in": "tabs",
+  "urls": [
+    "https://www.youtube.com",
+    "https://studio.youtube.com",
+    "https://analytics.youtube.com"
+  ]
+}
