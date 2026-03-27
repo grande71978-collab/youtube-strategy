@@ -1,0 +1,666 @@
+{
+  "generated_at": "2026-03-27T06:31:23.867876+00:00",
+  "summary": {
+    "unique_styles": 9,
+    "suno_generate_sessions": 9,
+    "suno_extend_sessions": 9,
+    "total_suno_clicks": 45,
+    "video_edit_steps": 18,
+    "use_cases_covered": [
+      "Emotional Wellness",
+      "Meditation",
+      "Relaxation/Ambient",
+      "Sleep",
+      "Study/Focus"
+    ],
+    "efficiency_note": "Sunoでの操作は合計 45 クリックのみ。 9 スタイルのベースクリップを生成後、 各 4 回 Extend して ~10分セグメントを作成。 あとは動画編集ソフトでループするだけで 18 本の長尺動画が完成します。"
+  },
+  "style_presets": [
+    {
+      "id": "sleep_shakuhachi_rain",
+      "use_case": "Sleep",
+      "description": "尺八＋雨音の深い睡眠用アンビエント",
+      "style_tags": "shakuhachi flute, japanese ambient, rain sounds, deep sleep, drone, meditative, slow tempo, no percussion, peaceful, traditional japanese, koto undertones, 432hz healing",
+      "title_prompt": "Shakuhachi Rain — Deep Sleep",
+      "base_key": "shakuhachi_rain",
+      "suggested_yt_durations": [
+        "3 Hours",
+        "8 Hours"
+      ],
+      "matched_yt_titles": [
+        "Ancient Japanese Flute Music for Deep Sleep | 1 Hour Koto Soundscape",
+        "Japanese Zen Sleep Music 1 Hour | Shakuhachi Bamboo Flute & Rain Sounds",
+        "Japanese Zen Sleep Music 2 Hours | Shakuhachi Bamboo Flute & Rain Sounds"
+      ]
+    },
+    {
+      "id": "sleep_koto_night",
+      "use_case": "Sleep",
+      "description": "琴＋夜の自然音・睡眠誘導",
+      "style_tags": "koto, japanese traditional, night ambience, crickets, sleep music, slow, gentle, no vocals, no drums, pentatonic scale, zen garden, minimal, healing frequency",
+      "title_prompt": "Koto Night Garden — Sleep",
+      "base_key": "koto_night",
+      "suggested_yt_durations": [
+        "3 Hours",
+        "8 Hours"
+      ],
+      "matched_yt_titles": [
+        "Ancient Japanese Flute Music for Deep Sleep | 1 Hour Koto Soundscape",
+        "Japanese Zen Sleep Music 1 Hour | Shakuhachi Bamboo Flute & Rain Sounds",
+        "Japanese Zen Sleep Music 2 Hours | Shakuhachi Bamboo Flute & Rain Sounds"
+      ]
+    },
+    {
+      "id": "meditation_shakuhachi_bowl",
+      "use_case": "Meditation",
+      "description": "尺八＋シンギングボウル・呼吸瞑想",
+      "style_tags": "shakuhachi flute, singing bowl, tibetan bells, japanese meditation, zen, breathing rhythm, slow, no lyrics, instrumental, temple ambience, reverb, mindfulness, 528hz",
+      "title_prompt": "Shakuhachi & Singing Bowl — Meditation",
+      "base_key": "shakuhachi_bowl",
+      "suggested_yt_durations": [
+        "1 Hour",
+        "2 Hours"
+      ],
+      "matched_yt_titles": [
+        "Shakuhachi & Koto | 1 Hour Japanese Meditation Music — Peaceful Zen Garden",
+        "Shakuhachi & Koto | 2 Hours Japanese Meditation Music — Peaceful Zen Garden",
+        "Shakuhachi Meditation Music | 1 Hour Deep Zen — Japanese Breathing Practice",
+        "Koto & Shinobue Flute | 1 Hour Japanese Meditation — Healing Sound Bath"
+      ]
+    },
+    {
+      "id": "meditation_shinobue_forest",
+      "use_case": "Meditation",
+      "description": "篠笛＋森の音・禅の朝",
+      "style_tags": "shinobue flute, japanese traditional, forest sounds, morning zen, birds, gentle breeze, meditation, serene, no percussion, pentatonic, bamboo forest, soft echo, peaceful",
+      "title_prompt": "Shinobue Forest — Zen Morning",
+      "base_key": "shinobue_forest",
+      "suggested_yt_durations": [
+        "1 Hour",
+        "2 Hours"
+      ],
+      "matched_yt_titles": [
+        "Shakuhachi & Koto | 1 Hour Japanese Meditation Music — Peaceful Zen Garden",
+        "Shakuhachi & Koto | 2 Hours Japanese Meditation Music — Peaceful Zen Garden",
+        "Shakuhachi Meditation Music | 1 Hour Deep Zen — Japanese Breathing Practice",
+        "Koto & Shinobue Flute | 1 Hour Japanese Meditation — Healing Sound Bath"
+      ]
+    },
+    {
+      "id": "focus_lofi_koto",
+      "use_case": "Study/Focus",
+      "description": "琴ベース・Lo-fi風 勉強BGM",
+      "style_tags": "koto, lo-fi, japanese ambient, study music, focus, soft beats, chill, instrumental, no lyrics, warm tone, background music, concentration, light percussion",
+      "title_prompt": "Koto Lo-fi — Study BGM",
+      "base_key": "lofi_koto",
+      "suggested_yt_durations": [
+        "1 Hour",
+        "2 Hours"
+      ],
+      "matched_yt_titles": [
+        "Japanese Zen Music for Studying | 1 Hour Shakuhachi & Koto — Deep Focus",
+        "1 Hour Japanese Ambient Music | Study & Work BGM — Bamboo Forest Atmosphere",
+        "2 Hours Japanese Ambient Music | Study & Work BGM — Bamboo Forest Atmosphere",
+        "Traditional Japanese Music for Focus | Koto & Shakuhachi — 1 Hour Loop"
+      ]
+    },
+    {
+      "id": "focus_shamisen_ambient",
+      "use_case": "Study/Focus",
+      "description": "三味線＋アンビエントパッド・作業集中",
+      "style_tags": "shamisen, japanese traditional, ambient pads, work music, concentration, steady tempo, instrumental, no vocals, edo period influence, subtle percussion, focus flow",
+      "title_prompt": "Shamisen Ambient — Work Focus",
+      "base_key": "shamisen_ambient",
+      "suggested_yt_durations": [
+        "1 Hour",
+        "2 Hours"
+      ],
+      "matched_yt_titles": [
+        "Japanese Zen Music for Studying | 1 Hour Shakuhachi & Koto — Deep Focus",
+        "1 Hour Japanese Ambient Music | Study & Work BGM — Bamboo Forest Atmosphere",
+        "2 Hours Japanese Ambient Music | Study & Work BGM — Bamboo Forest Atmosphere",
+        "Traditional Japanese Music for Focus | Koto & Shakuhachi — 1 Hour Loop"
+      ]
+    },
+    {
+      "id": "relax_koto_harp",
+      "use_case": "Relaxation/Ambient",
+      "description": "琴＋ハープ・夕暮れの庭",
+      "style_tags": "koto, harp, japanese ambient, relaxing, evening garden, gentle, no percussion, instrumental, zen, cherry blossom, soft reverb, warm, peaceful atmosphere",
+      "title_prompt": "Koto & Harp — Evening Calm",
+      "base_key": "koto_harp",
+      "suggested_yt_durations": [
+        "1 Hour",
+        "2 Hours"
+      ],
+      "matched_yt_titles": [
+        "Relaxing Japanese Music | 1 Hour Koto Harp & Shakuhachi — Evening Calm",
+        "Relaxing Japanese Music | 2 Hours Koto Harp & Shakuhachi — Evening Calm",
+        "Japanese Ambient Music 1 Hour | Tranquil Zen — Sakura Garden Soundscape",
+        "Japanese Ambient Music 2 Hours | Tranquil Zen — Sakura Garden Soundscape"
+      ]
+    },
+    {
+      "id": "relax_samurai_era",
+      "use_case": "Relaxation/Ambient",
+      "description": "武士時代の情景・琵琶＋尺八",
+      "style_tags": "biwa lute, shakuhachi, samurai era, feudal japan, cinematic, ambient, no lyrics, traditional japanese, misty mountains, historical atmosphere, slow epic, koto accent",
+      "title_prompt": "Samurai Era — Biwa & Shakuhachi",
+      "base_key": "samurai_biwa",
+      "suggested_yt_durations": [
+        "1 Hour",
+        "2 Hours"
+      ],
+      "matched_yt_titles": [
+        "Relaxing Japanese Music | 1 Hour Koto Harp & Shakuhachi — Evening Calm",
+        "Relaxing Japanese Music | 2 Hours Koto Harp & Shakuhachi — Evening Calm",
+        "Japanese Ambient Music 1 Hour | Tranquil Zen — Sakura Garden Soundscape",
+        "Japanese Ambient Music 2 Hours | Tranquil Zen — Sakura Garden Soundscape"
+      ]
+    },
+    {
+      "id": "wellness_anxiety_relief",
+      "use_case": "Emotional Wellness",
+      "description": "不安解消・癒しの尺八ソロ",
+      "style_tags": "shakuhachi flute solo, healing, anxiety relief, japanese zen, slow breath-like phrasing, no percussion, soft, emotional, introspective, 396hz liberation frequency, nature background",
+      "title_prompt": "Shakuhachi Healing — Anxiety Relief",
+      "base_key": "shakuhachi_healing",
+      "suggested_yt_durations": [
+        "1 Hour",
+        "2 Hours"
+      ],
+      "matched_yt_titles": [
+        "Peaceful Samurai Era Music | 1 Hour Shakuhachi Flute — Feudal Japan Ambience",
+        "Peaceful Samurai Era Music | 2 Hours Shakuhachi Flute — Feudal Japan Ambience",
+        "Shakuhachi Flute for Anxiety Relief | Gentle Japanese Zen — 1 Hour"
+      ]
+    }
+  ],
+  "generation_plan": [
+    {
+      "session": 1,
+      "phase": "base_generation",
+      "preset_id": "sleep_shakuhachi_rain",
+      "base_key": "shakuhachi_rain",
+      "use_case": "Sleep",
+      "action": "Generate (Suno)",
+      "style_tags": "shakuhachi flute, japanese ambient, rain sounds, deep sleep, drone, meditative, slow tempo, no percussion, peaceful, traditional japanese, koto undertones, 432hz healing",
+      "title_prompt": "Shakuhachi Rain — Deep Sleep",
+      "output_duration_min": 2,
+      "note": "2〜3バリエーションを生成して最良の1本を選ぶ。 気に入った音質・雰囲気のものを次のExtendへ進める。"
+    },
+    {
+      "session": 2,
+      "phase": "extend_to_loop_segment",
+      "preset_id": "sleep_shakuhachi_rain",
+      "base_key": "shakuhachi_rain",
+      "use_case": "Sleep",
+      "action": "Extend × 4 (Suno)",
+      "style_tags": "shakuhachi flute, japanese ambient, rain sounds, deep sleep, drone, meditative, slow tempo, no percussion, peaceful, traditional japanese, koto undertones, 432hz healing",
+      "title_prompt": "Shakuhachi Rain — Deep Sleep",
+      "extends_needed": 4,
+      "segment_duration_min": 10,
+      "note": "同じ style_tags を維持しながら 4 回 Extend。 完成した ~10分セグメントを保存する。"
+    },
+    {
+      "session": 3,
+      "phase": "video_edit_loop",
+      "preset_id": "sleep_shakuhachi_rain",
+      "base_key": "shakuhachi_rain",
+      "use_case": "Sleep",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "3 Hours",
+      "target_min": 180,
+      "loops_needed": 18,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 18 回ループ → 約 180 分 (目標: 180 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 4,
+      "phase": "video_edit_loop",
+      "preset_id": "sleep_shakuhachi_rain",
+      "base_key": "shakuhachi_rain",
+      "use_case": "Sleep",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "8 Hours",
+      "target_min": 480,
+      "loops_needed": 48,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 48 回ループ → 約 480 分 (目標: 480 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 5,
+      "phase": "base_generation",
+      "preset_id": "sleep_koto_night",
+      "base_key": "koto_night",
+      "use_case": "Sleep",
+      "action": "Generate (Suno)",
+      "style_tags": "koto, japanese traditional, night ambience, crickets, sleep music, slow, gentle, no vocals, no drums, pentatonic scale, zen garden, minimal, healing frequency",
+      "title_prompt": "Koto Night Garden — Sleep",
+      "output_duration_min": 2,
+      "note": "2〜3バリエーションを生成して最良の1本を選ぶ。 気に入った音質・雰囲気のものを次のExtendへ進める。"
+    },
+    {
+      "session": 6,
+      "phase": "extend_to_loop_segment",
+      "preset_id": "sleep_koto_night",
+      "base_key": "koto_night",
+      "use_case": "Sleep",
+      "action": "Extend × 4 (Suno)",
+      "style_tags": "koto, japanese traditional, night ambience, crickets, sleep music, slow, gentle, no vocals, no drums, pentatonic scale, zen garden, minimal, healing frequency",
+      "title_prompt": "Koto Night Garden — Sleep",
+      "extends_needed": 4,
+      "segment_duration_min": 10,
+      "note": "同じ style_tags を維持しながら 4 回 Extend。 完成した ~10分セグメントを保存する。"
+    },
+    {
+      "session": 7,
+      "phase": "video_edit_loop",
+      "preset_id": "sleep_koto_night",
+      "base_key": "koto_night",
+      "use_case": "Sleep",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "3 Hours",
+      "target_min": 180,
+      "loops_needed": 18,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 18 回ループ → 約 180 分 (目標: 180 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 8,
+      "phase": "video_edit_loop",
+      "preset_id": "sleep_koto_night",
+      "base_key": "koto_night",
+      "use_case": "Sleep",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "8 Hours",
+      "target_min": 480,
+      "loops_needed": 48,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 48 回ループ → 約 480 分 (目標: 480 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 9,
+      "phase": "base_generation",
+      "preset_id": "meditation_shakuhachi_bowl",
+      "base_key": "shakuhachi_bowl",
+      "use_case": "Meditation",
+      "action": "Generate (Suno)",
+      "style_tags": "shakuhachi flute, singing bowl, tibetan bells, japanese meditation, zen, breathing rhythm, slow, no lyrics, instrumental, temple ambience, reverb, mindfulness, 528hz",
+      "title_prompt": "Shakuhachi & Singing Bowl — Meditation",
+      "output_duration_min": 2,
+      "note": "2〜3バリエーションを生成して最良の1本を選ぶ。 気に入った音質・雰囲気のものを次のExtendへ進める。"
+    },
+    {
+      "session": 10,
+      "phase": "extend_to_loop_segment",
+      "preset_id": "meditation_shakuhachi_bowl",
+      "base_key": "shakuhachi_bowl",
+      "use_case": "Meditation",
+      "action": "Extend × 4 (Suno)",
+      "style_tags": "shakuhachi flute, singing bowl, tibetan bells, japanese meditation, zen, breathing rhythm, slow, no lyrics, instrumental, temple ambience, reverb, mindfulness, 528hz",
+      "title_prompt": "Shakuhachi & Singing Bowl — Meditation",
+      "extends_needed": 4,
+      "segment_duration_min": 10,
+      "note": "同じ style_tags を維持しながら 4 回 Extend。 完成した ~10分セグメントを保存する。"
+    },
+    {
+      "session": 11,
+      "phase": "video_edit_loop",
+      "preset_id": "meditation_shakuhachi_bowl",
+      "base_key": "shakuhachi_bowl",
+      "use_case": "Meditation",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "1 Hour",
+      "target_min": 60,
+      "loops_needed": 6,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 6 回ループ → 約 60 分 (目標: 60 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 12,
+      "phase": "video_edit_loop",
+      "preset_id": "meditation_shakuhachi_bowl",
+      "base_key": "shakuhachi_bowl",
+      "use_case": "Meditation",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "2 Hours",
+      "target_min": 120,
+      "loops_needed": 12,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 12 回ループ → 約 120 分 (目標: 120 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 13,
+      "phase": "base_generation",
+      "preset_id": "meditation_shinobue_forest",
+      "base_key": "shinobue_forest",
+      "use_case": "Meditation",
+      "action": "Generate (Suno)",
+      "style_tags": "shinobue flute, japanese traditional, forest sounds, morning zen, birds, gentle breeze, meditation, serene, no percussion, pentatonic, bamboo forest, soft echo, peaceful",
+      "title_prompt": "Shinobue Forest — Zen Morning",
+      "output_duration_min": 2,
+      "note": "2〜3バリエーションを生成して最良の1本を選ぶ。 気に入った音質・雰囲気のものを次のExtendへ進める。"
+    },
+    {
+      "session": 14,
+      "phase": "extend_to_loop_segment",
+      "preset_id": "meditation_shinobue_forest",
+      "base_key": "shinobue_forest",
+      "use_case": "Meditation",
+      "action": "Extend × 4 (Suno)",
+      "style_tags": "shinobue flute, japanese traditional, forest sounds, morning zen, birds, gentle breeze, meditation, serene, no percussion, pentatonic, bamboo forest, soft echo, peaceful",
+      "title_prompt": "Shinobue Forest — Zen Morning",
+      "extends_needed": 4,
+      "segment_duration_min": 10,
+      "note": "同じ style_tags を維持しながら 4 回 Extend。 完成した ~10分セグメントを保存する。"
+    },
+    {
+      "session": 15,
+      "phase": "video_edit_loop",
+      "preset_id": "meditation_shinobue_forest",
+      "base_key": "shinobue_forest",
+      "use_case": "Meditation",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "1 Hour",
+      "target_min": 60,
+      "loops_needed": 6,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 6 回ループ → 約 60 分 (目標: 60 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 16,
+      "phase": "video_edit_loop",
+      "preset_id": "meditation_shinobue_forest",
+      "base_key": "shinobue_forest",
+      "use_case": "Meditation",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "2 Hours",
+      "target_min": 120,
+      "loops_needed": 12,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 12 回ループ → 約 120 分 (目標: 120 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 17,
+      "phase": "base_generation",
+      "preset_id": "focus_lofi_koto",
+      "base_key": "lofi_koto",
+      "use_case": "Study/Focus",
+      "action": "Generate (Suno)",
+      "style_tags": "koto, lo-fi, japanese ambient, study music, focus, soft beats, chill, instrumental, no lyrics, warm tone, background music, concentration, light percussion",
+      "title_prompt": "Koto Lo-fi — Study BGM",
+      "output_duration_min": 2,
+      "note": "2〜3バリエーションを生成して最良の1本を選ぶ。 気に入った音質・雰囲気のものを次のExtendへ進める。"
+    },
+    {
+      "session": 18,
+      "phase": "extend_to_loop_segment",
+      "preset_id": "focus_lofi_koto",
+      "base_key": "lofi_koto",
+      "use_case": "Study/Focus",
+      "action": "Extend × 4 (Suno)",
+      "style_tags": "koto, lo-fi, japanese ambient, study music, focus, soft beats, chill, instrumental, no lyrics, warm tone, background music, concentration, light percussion",
+      "title_prompt": "Koto Lo-fi — Study BGM",
+      "extends_needed": 4,
+      "segment_duration_min": 10,
+      "note": "同じ style_tags を維持しながら 4 回 Extend。 完成した ~10分セグメントを保存する。"
+    },
+    {
+      "session": 19,
+      "phase": "video_edit_loop",
+      "preset_id": "focus_lofi_koto",
+      "base_key": "lofi_koto",
+      "use_case": "Study/Focus",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "1 Hour",
+      "target_min": 60,
+      "loops_needed": 6,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 6 回ループ → 約 60 分 (目標: 60 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 20,
+      "phase": "video_edit_loop",
+      "preset_id": "focus_lofi_koto",
+      "base_key": "lofi_koto",
+      "use_case": "Study/Focus",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "2 Hours",
+      "target_min": 120,
+      "loops_needed": 12,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 12 回ループ → 約 120 分 (目標: 120 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 21,
+      "phase": "base_generation",
+      "preset_id": "focus_shamisen_ambient",
+      "base_key": "shamisen_ambient",
+      "use_case": "Study/Focus",
+      "action": "Generate (Suno)",
+      "style_tags": "shamisen, japanese traditional, ambient pads, work music, concentration, steady tempo, instrumental, no vocals, edo period influence, subtle percussion, focus flow",
+      "title_prompt": "Shamisen Ambient — Work Focus",
+      "output_duration_min": 2,
+      "note": "2〜3バリエーションを生成して最良の1本を選ぶ。 気に入った音質・雰囲気のものを次のExtendへ進める。"
+    },
+    {
+      "session": 22,
+      "phase": "extend_to_loop_segment",
+      "preset_id": "focus_shamisen_ambient",
+      "base_key": "shamisen_ambient",
+      "use_case": "Study/Focus",
+      "action": "Extend × 4 (Suno)",
+      "style_tags": "shamisen, japanese traditional, ambient pads, work music, concentration, steady tempo, instrumental, no vocals, edo period influence, subtle percussion, focus flow",
+      "title_prompt": "Shamisen Ambient — Work Focus",
+      "extends_needed": 4,
+      "segment_duration_min": 10,
+      "note": "同じ style_tags を維持しながら 4 回 Extend。 完成した ~10分セグメントを保存する。"
+    },
+    {
+      "session": 23,
+      "phase": "video_edit_loop",
+      "preset_id": "focus_shamisen_ambient",
+      "base_key": "shamisen_ambient",
+      "use_case": "Study/Focus",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "1 Hour",
+      "target_min": 60,
+      "loops_needed": 6,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 6 回ループ → 約 60 分 (目標: 60 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 24,
+      "phase": "video_edit_loop",
+      "preset_id": "focus_shamisen_ambient",
+      "base_key": "shamisen_ambient",
+      "use_case": "Study/Focus",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "2 Hours",
+      "target_min": 120,
+      "loops_needed": 12,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 12 回ループ → 約 120 分 (目標: 120 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 25,
+      "phase": "base_generation",
+      "preset_id": "relax_koto_harp",
+      "base_key": "koto_harp",
+      "use_case": "Relaxation/Ambient",
+      "action": "Generate (Suno)",
+      "style_tags": "koto, harp, japanese ambient, relaxing, evening garden, gentle, no percussion, instrumental, zen, cherry blossom, soft reverb, warm, peaceful atmosphere",
+      "title_prompt": "Koto & Harp — Evening Calm",
+      "output_duration_min": 2,
+      "note": "2〜3バリエーションを生成して最良の1本を選ぶ。 気に入った音質・雰囲気のものを次のExtendへ進める。"
+    },
+    {
+      "session": 26,
+      "phase": "extend_to_loop_segment",
+      "preset_id": "relax_koto_harp",
+      "base_key": "koto_harp",
+      "use_case": "Relaxation/Ambient",
+      "action": "Extend × 4 (Suno)",
+      "style_tags": "koto, harp, japanese ambient, relaxing, evening garden, gentle, no percussion, instrumental, zen, cherry blossom, soft reverb, warm, peaceful atmosphere",
+      "title_prompt": "Koto & Harp — Evening Calm",
+      "extends_needed": 4,
+      "segment_duration_min": 10,
+      "note": "同じ style_tags を維持しながら 4 回 Extend。 完成した ~10分セグメントを保存する。"
+    },
+    {
+      "session": 27,
+      "phase": "video_edit_loop",
+      "preset_id": "relax_koto_harp",
+      "base_key": "koto_harp",
+      "use_case": "Relaxation/Ambient",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "1 Hour",
+      "target_min": 60,
+      "loops_needed": 6,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 6 回ループ → 約 60 分 (目標: 60 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 28,
+      "phase": "video_edit_loop",
+      "preset_id": "relax_koto_harp",
+      "base_key": "koto_harp",
+      "use_case": "Relaxation/Ambient",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "2 Hours",
+      "target_min": 120,
+      "loops_needed": 12,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 12 回ループ → 約 120 分 (目標: 120 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 29,
+      "phase": "base_generation",
+      "preset_id": "relax_samurai_era",
+      "base_key": "samurai_biwa",
+      "use_case": "Relaxation/Ambient",
+      "action": "Generate (Suno)",
+      "style_tags": "biwa lute, shakuhachi, samurai era, feudal japan, cinematic, ambient, no lyrics, traditional japanese, misty mountains, historical atmosphere, slow epic, koto accent",
+      "title_prompt": "Samurai Era — Biwa & Shakuhachi",
+      "output_duration_min": 2,
+      "note": "2〜3バリエーションを生成して最良の1本を選ぶ。 気に入った音質・雰囲気のものを次のExtendへ進める。"
+    },
+    {
+      "session": 30,
+      "phase": "extend_to_loop_segment",
+      "preset_id": "relax_samurai_era",
+      "base_key": "samurai_biwa",
+      "use_case": "Relaxation/Ambient",
+      "action": "Extend × 4 (Suno)",
+      "style_tags": "biwa lute, shakuhachi, samurai era, feudal japan, cinematic, ambient, no lyrics, traditional japanese, misty mountains, historical atmosphere, slow epic, koto accent",
+      "title_prompt": "Samurai Era — Biwa & Shakuhachi",
+      "extends_needed": 4,
+      "segment_duration_min": 10,
+      "note": "同じ style_tags を維持しながら 4 回 Extend。 完成した ~10分セグメントを保存する。"
+    },
+    {
+      "session": 31,
+      "phase": "video_edit_loop",
+      "preset_id": "relax_samurai_era",
+      "base_key": "samurai_biwa",
+      "use_case": "Relaxation/Ambient",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "1 Hour",
+      "target_min": 60,
+      "loops_needed": 6,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 6 回ループ → 約 60 分 (目標: 60 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 32,
+      "phase": "video_edit_loop",
+      "preset_id": "relax_samurai_era",
+      "base_key": "samurai_biwa",
+      "use_case": "Relaxation/Ambient",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "2 Hours",
+      "target_min": 120,
+      "loops_needed": 12,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 12 回ループ → 約 120 分 (目標: 120 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 33,
+      "phase": "base_generation",
+      "preset_id": "wellness_anxiety_relief",
+      "base_key": "shakuhachi_healing",
+      "use_case": "Emotional Wellness",
+      "action": "Generate (Suno)",
+      "style_tags": "shakuhachi flute solo, healing, anxiety relief, japanese zen, slow breath-like phrasing, no percussion, soft, emotional, introspective, 396hz liberation frequency, nature background",
+      "title_prompt": "Shakuhachi Healing — Anxiety Relief",
+      "output_duration_min": 2,
+      "note": "2〜3バリエーションを生成して最良の1本を選ぶ。 気に入った音質・雰囲気のものを次のExtendへ進める。"
+    },
+    {
+      "session": 34,
+      "phase": "extend_to_loop_segment",
+      "preset_id": "wellness_anxiety_relief",
+      "base_key": "shakuhachi_healing",
+      "use_case": "Emotional Wellness",
+      "action": "Extend × 4 (Suno)",
+      "style_tags": "shakuhachi flute solo, healing, anxiety relief, japanese zen, slow breath-like phrasing, no percussion, soft, emotional, introspective, 396hz liberation frequency, nature background",
+      "title_prompt": "Shakuhachi Healing — Anxiety Relief",
+      "extends_needed": 4,
+      "segment_duration_min": 10,
+      "note": "同じ style_tags を維持しながら 4 回 Extend。 完成した ~10分セグメントを保存する。"
+    },
+    {
+      "session": 35,
+      "phase": "video_edit_loop",
+      "preset_id": "wellness_anxiety_relief",
+      "base_key": "shakuhachi_healing",
+      "use_case": "Emotional Wellness",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "1 Hour",
+      "target_min": 60,
+      "loops_needed": 6,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 6 回ループ → 約 60 分 (目標: 60 分)。 Sunoでの作業は 5 クリックのみ。"
+    },
+    {
+      "session": 36,
+      "phase": "video_edit_loop",
+      "preset_id": "wellness_anxiety_relief",
+      "base_key": "shakuhachi_healing",
+      "use_case": "Emotional Wellness",
+      "action": "Loop in video editor (DaVinci / Premiere / CapCut)",
+      "target_duration": "2 Hours",
+      "target_min": 120,
+      "loops_needed": 12,
+      "segment_min": 10,
+      "suno_clicks": 5,
+      "note": "~10分セグメントを 12 回ループ → 約 120 分 (目標: 120 分)。 Sunoでの作業は 5 クリックのみ。"
+    }
+  ],
+  "usage_tips": [
+    "1. SunoのStyle of Musicに style_tags をそのまま貼り付けてください。",
+    "2. base_generation フェーズで2〜3バリエーションを生成し、最良のものを選択。",
+    "3. 選んだクリップを Extend する際、同じ style_tags を維持すると音楽的一貫性が保たれます。",
+    "4. extends_needed 回 Extend すれば target_duration に到達します。",
+    "5. 同じ base_key のクリップは同一ベースから拡張できるため、再生成不要です。",
+    "6. 長尺（3時間以上）は複数の短いセグメントを動画編集ソフトで結合する方が効率的です。"
+  ]
+}
